@@ -1,0 +1,60 @@
+body{
+margin:0;
+font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+background: linear-gradient(135deg,#020617,#0f172a,#1e293b);
+min-height:100vh;
+color:white;
+}
+
+a{
+text-decoration:none;
+color:inherit;
+}
+
+/* MAIN CONTAINER */
+
+.container{
+max-width:800px;
+margin:auto;
+background:#1e293b;
+padding:25px;
+border-radius:10px;
+box-shadow:0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* INPUT FIELDS */
+
+input,select{
+width:100%;
+padding:10px;
+margin:8px 0;
+border-radius:6px;
+border:none;
+background:#0f172a;
+color:white;
+}
+
+/* BUTTON */
+
+button{
+padding:10px 20px;
+background:#6366f1;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+margin-top:10px;
+transition:0.2s;
+}
+
+button:hover
+
+/* FIELD CARD */
+
+.field{
+background:#0f172a;
+border:1px solid #334155;
+padding:12px;
+margin-bottom:12px;
+border-radius:6px;
+}
